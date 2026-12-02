@@ -1,0 +1,218 @@
+[
+{
+"nom": "yuzu",
+"famille": "gout",
+"statut": "tendance émergente",
+"croissance_3m_pct": 72.0,
+"note_moyenne": 4.33,
+"nb_avis": 21,
+"volume_3m": 454,
+"tds": 71.0,
+"classe_tds": "Durable probable",
+"duree_estimee": "2 à 3 ans",
+"horizon": "fin 2028 à fin 2029",
+"indice_potentiel_ca": 100,
+"verdict": "À prioriser",
+"meilleurs_pays": [
+{
+"pays": "Corée du Sud",
+"croissance_3m_pct": 114.0
+},
+{
+"pays": "France",
+"croissance_3m_pct": 95.0
+}
+],
+"decalage_parfum_mois": 5,
+"avertissement": "Données fictives de démonstration. Durées et indice = hypothèses.",
+"resume": "yuzu (gout) : tendance émergente, croissance 72 % sur 3 mois, note 4.33 sur 5, durée estimée 2 à 3 ans (fin 2028 à fin 2029), indice de potentiel de chiffre d'affaires 100 sur 100, verdict : À prioriser. Pays en tête : Corée du Sud (+114 %), France (+95 %)."
+},
+{
+"nom": "piment fermenté",
+"famille": "gout",
+"statut": "tendance émergente",
+"croissance_3m_pct": 84.0,
+"note_moyenne": 3.33,
+"nb_avis": 18,
+"volume_3m": 472,
+"tds": 68.0,
+"classe_tds": "Durable probable",
+"duree_estimee": "1 à 2 ans",
+"horizon": "fin 2027 à fin 2028",
+"indice_potentiel_ca": 86,
+"verdict": "À surveiller",
+"meilleurs_pays": [
+{
+"pays": "France",
+"croissance_3m_pct": 186.0
+},
+{
+"pays": "Philippines",
+"croissance_3m_pct": 4.0
+}
+],
+"decalage_parfum_mois": null,
+"avertissement": "Données fictives de démonstration. Durées et indice = hypothèses.",
+"resume": "piment fermenté (gout) : tendance émergente, croissance 84 % sur 3 mois, note 3.33 sur 5, durée estimée 1 à 2 ans (fin 2027 à fin 2028), indice de potentiel de chiffre d'affaires 86 sur 100, verdict : À surveiller. Pays en tête : France (+186 %), Philippines (+4 %)."
+},
+{
+"nom": "ube",
+"famille": "gout",
+"statut": "tendance émergente",
+"croissance_3m_pct": 72.0,
+"note_moyenne": 4.21,
+"nb_avis": 14,
+"volume_3m": 332,
+"tds": 75.0,
+"classe_tds": "Durable probable",
+"duree_estimee": "2 à 3 ans",
+"horizon": "fin 2028 à fin 2029",
+"indice_potentiel_ca": 71,
+"verdict": "À prioriser",
+"meilleurs_pays": [
+{
+"pays": "Philippines",
+"croissance_3m_pct": 152.0
+},
+{
+"pays": "Royaume-Uni",
+"croissance_3m_pct": 64.0
+}
+],
+"decalage_parfum_mois": null,
+"avertissement": "Données fictives de démonstration. Durées et indice = hypothèses.",
+"resume": "ube (gout) : tendance émergente, croissance 72 % sur 3 mois, note 4.21 sur 5, durée estimée 2 à 3 ans (fin 2028 à fin 2029), indice de potentiel de chiffre d'affaires 71 sur 100, verdict : À prioriser. Pays en tête : Philippines (+152 %), Royaume-Uni (+64 %)."
+},
+{
+"nom": "vétiver",
+"famille": "parfum",
+"statut": "à surveiller (limite)",
+"croissance_3m_pct": 30.0,
+"note_moyenne": 3.81,
+"nb_avis": 27,
+"volume_3m": 438,
+"tds": null,
+"classe_tds": "",
+"duree_estimee": "non estimée",
+"horizon": "",
+"indice_potentiel_ca": 64,
+"verdict": "À surveiller",
+"meilleurs_pays": [
+{
+"pays": "Royaume-Uni",
+"croissance_3m_pct": 93.0
+},
+{
+"pays": "Corée du Sud",
+"croissance_3m_pct": 24.0
+}
+],
+"decalage_parfum_mois": null,
+"avertissement": "Données fictives de démonstration. Durées et indice = hypothèses.",
+"resume": "vétiver (parfum) : à surveiller (limite), croissance 30 % sur 3 mois, note 3.81 sur 5, durée : non estimée, indice de potentiel de chiffre d'affaires 64 sur 100, verdict : À surveiller. Pays en tête : Royaume-Uni (+93 %), Corée du Sud (+24 %)."
+},
+{
+"nom": "matcha",
+"famille": "gout",
+"statut": "valeur installée",
+"croissance_3m_pct": 0.0,
+"note_moyenne": 4.15,
+"nb_avis": 47,
+"volume_3m": 515,
+"tds": null,
+"classe_tds": "",
+"duree_estimee": "installée, sans date de fin prévue",
+"horizon": "",
+"indice_potentiel_ca": 63,
+"verdict": "Valeur installée",
+"meilleurs_pays": [],
+"decalage_parfum_mois": null,
+"avertissement": "Données fictives de démonstration. Durées et indice = hypothèses.",
+"resume": "matcha (gout) : valeur installée, croissance 0 % sur 3 mois, note 4.15 sur 5, durée : installée, sans date de fin prévue, indice de potentiel de chiffre d'affaires 63 sur 100, verdict : Valeur installée. Pays en tête : sans pays en tête."
+},
+{
+"nom": "hibiscus",
+"famille": "gout",
+"statut": "valeur installée",
+"croissance_3m_pct": 2.0,
+"note_moyenne": 3.88,
+"nb_avis": 34,
+"volume_3m": 418,
+"tds": null,
+"classe_tds": "",
+"duree_estimee": "installée, sans date de fin prévue",
+"horizon": "",
+"indice_potentiel_ca": 49,
+"verdict": "Faible priorité",
+"meilleurs_pays": [],
+"decalage_parfum_mois": null,
+"avertissement": "Données fictives de démonstration. Durées et indice = hypothèses.",
+"resume": "hibiscus (gout) : valeur installée, croissance 2 % sur 3 mois, note 3.88 sur 5, durée : installée, sans date de fin prévue, indice de potentiel de chiffre d'affaires 49 sur 100, verdict : Faible priorité. Pays en tête : sans pays en tête."
+},
+{
+"nom": "tubéreuse",
+"famille": "parfum",
+"statut": "tendance émergente",
+"croissance_3m_pct": 51.0,
+"note_moyenne": 4.13,
+"nb_avis": 15,
+"volume_3m": 236,
+"tds": 76.0,
+"classe_tds": "Durable probable",
+"duree_estimee": "2 à 3 ans",
+"horizon": "fin 2028 à fin 2029",
+"indice_potentiel_ca": 44,
+"verdict": "À prioriser",
+"meilleurs_pays": [
+{
+"pays": "France",
+"croissance_3m_pct": 95.0
+},
+{
+"pays": "Royaume-Uni",
+"croissance_3m_pct": 41.0
+}
+],
+"decalage_parfum_mois": null,
+"avertissement": "Données fictives de démonstration. Durées et indice = hypothèses.",
+"resume": "tubéreuse (parfum) : tendance émergente, croissance 51 % sur 3 mois, note 4.13 sur 5, durée estimée 2 à 3 ans (fin 2028 à fin 2029), indice de potentiel de chiffre d'affaires 44 sur 100, verdict : À prioriser. Pays en tête : France (+95 %), Royaume-Uni (+41 %)."
+},
+{
+"nom": "oud",
+"famille": "parfum",
+"statut": "valeur installée",
+"croissance_3m_pct": -1.0,
+"note_moyenne": 3.81,
+"nb_avis": 32,
+"volume_3m": 330,
+"tds": null,
+"classe_tds": "",
+"duree_estimee": "installée, sans date de fin prévue",
+"horizon": "",
+"indice_potentiel_ca": 37,
+"verdict": "Faible priorité",
+"meilleurs_pays": [],
+"decalage_parfum_mois": null,
+"avertissement": "Données fictives de démonstration. Durées et indice = hypothèses.",
+"resume": "oud (parfum) : valeur installée, croissance -1 % sur 3 mois, note 3.81 sur 5, durée : installée, sans date de fin prévue, indice de potentiel de chiffre d'affaires 37 sur 100, verdict : Faible priorité. Pays en tête : sans pays en tête."
+},
+{
+"nom": "néroli",
+"famille": "parfum",
+"statut": "valeur installée",
+"croissance_3m_pct": 2.0,
+"note_moyenne": 4.12,
+"nb_avis": 17,
+"volume_3m": 167,
+"tds": null,
+"classe_tds": "",
+"duree_estimee": "installée, sans date de fin prévue",
+"horizon": "",
+"indice_potentiel_ca": 21,
+"verdict": "Valeur installée",
+"meilleurs_pays": [],
+"decalage_parfum_mois": null,
+"avertissement": "Données fictives de démonstration. Durées et indice = hypothèses.",
+"resume": "néroli (parfum) : valeur installée, croissance 2 % sur 3 mois, note 4.12 sur 5, durée : installée, sans date de fin prévue, indice de potentiel de chiffre d'affaires 21 sur 100, verdict : Valeur installée. Pays en tête : sans pays en tête."
+}
+]
